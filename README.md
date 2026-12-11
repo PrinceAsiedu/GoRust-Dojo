@@ -1,7 +1,7 @@
 # GoRust Dojo
 ## A deliberate engineering, systems-thinking and professional-brand programme
 
-Welcome. This repository is the working curriculum for a 30-day programme designed to strengthen practical software-engineering ability through **Rust and Go**, while producing a public, reviewable body of work.
+Welcome. This repository is the working curriculum for a 30-problem programme designed to strengthen practical software-engineering ability through **Rust and Go**, while producing a public, reviewable body of work.
 
 This is not simply a streak challenge or a collection of copied solutions. The purpose is to practise engineering deliberately: understand a requirement, reason about a design, implement it, test it, analyse trade-offs, document decisions and communicate what was learned.
 
@@ -22,7 +22,7 @@ By the end of the programme, the intended outcomes are:
 - A repeatable habit of communicating technical learning clearly on LinkedIn.
 - A clearer professional narrative around software engineering, systems, open source and software security.
 
-The programme is a focused month of practice, not a promise of mastery. Use the work as evidence of learning and capability; do not describe a topic as mastered merely because one exercise is complete.
+The programme is a focused period of practice, not a promise of mastery. Use the work as evidence of learning and capability; do not describe a topic as mastered merely because one exercise is complete.
 
 ## 2. The four dimensions of each problem
 
@@ -33,9 +33,9 @@ Every daily problem is intended to exercise four dimensions:
 3. **Technical reasoning:** Can you explain the algorithm, complexity, constraints and trade-offs?
 4. **Communication:** Can another engineer understand the problem, implementation and lessons from your documentation?
 
-For the first 21 days, the emphasis moves from fundamentals to algorithmic reasoning. The final nine days introduce more practical systems and application-engineering concerns.
+For the first 21 problems, the emphasis moves from fundamentals to algorithmic reasoning. The final nine problems introduce more practical systems and application-engineering concerns.
 
-## 3. The 30-day curriculum
+## 3. The 30-problem curriculum
 
 | Problem | Main learning area |
 |---|---|
@@ -121,19 +121,25 @@ Current layout of this repository:
 │   ├── 01-configurable-fizzbuzz-engine.md
 │   ├── 02-unicode-aware-text-reverser.md
 │   └── ... (through 30)
+├── notes/
+│   └── 01-configurable-fizzbuzz-engine.md   # per-problem implementation notes
 ├── rust/
-│   └── fizzbuzz/                  # problem 01 (Rust)
+│   └── fizzbuzz/                             # problem 01 (Rust)
 │       ├── Cargo.toml
 │       ├── Cargo.lock
 │       └── src/
 │           ├── main.rs
 │           └── fizzbuzz.rs
-├── go/                            # Go solutions (WIP)
+├── go/
+│   └── fizzbuzz/                             # problem 01 (Go)
+│       ├── go.mod
+│       ├── main.go
+│       └── fizzbuzz.go
 └── .github/
     └── workflows/
 ```
 
-As more problems are solved, add corresponding solution folders under `rust/` and `go/`.
+As more problems are solved, add corresponding solution folders under `rust/` and `go/`, and a matching note under `notes/`.
 
 
 Keep each language's build and test setup straightforward. For Rust, use Cargo. For Go, use Go modules and the standard `go test` workflow. Add dependencies only when they materially help solve the stated problem.
