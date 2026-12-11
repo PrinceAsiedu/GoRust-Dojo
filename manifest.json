@@ -1,0 +1,191 @@
+{
+  "programme": "30 Days of Rust and Go",
+  "problem_count": 30,
+  "languages_in_initial_track": [
+    "Rust",
+    "Go"
+  ],
+  "problem_specs_language_independent": true,
+  "problems": [
+    {
+      "day": 1,
+      "title": "Configurable FizzBuzz Engine",
+      "difficulty": "Beginner",
+      "file": "problems/01-configurable-fizzbuzz-engine.md"
+    },
+    {
+      "day": 2,
+      "title": "Unicode-Aware Text Reverser",
+      "difficulty": "Beginner",
+      "file": "problems/02-unicode-aware-text-reverser.md"
+    },
+    {
+      "day": 3,
+      "title": "Palindrome Analyzer",
+      "difficulty": "Beginner",
+      "file": "problems/03-palindrome-analyzer.md"
+    },
+    {
+      "day": 4,
+      "title": "Frequency Counter and Top-K Words",
+      "difficulty": "Beginner\u2013Intermediate",
+      "file": "problems/04-frequency-counter-and-top-k-words.md"
+    },
+    {
+      "day": 5,
+      "title": "Deduplicating Collection with Stable Order",
+      "difficulty": "Beginner",
+      "file": "problems/05-deduplicating-collection-with-stable-order.md"
+    },
+    {
+      "day": 6,
+      "title": "Second Distinct Maximum with Streaming Input",
+      "difficulty": "Beginner\u2013Intermediate",
+      "file": "problems/06-second-distinct-maximum-with-streaming-input.md"
+    },
+    {
+      "day": 7,
+      "title": "Anagram Groups",
+      "difficulty": "Beginner\u2013Intermediate",
+      "file": "problems/07-anagram-groups.md"
+    },
+    {
+      "day": 8,
+      "title": "Two-Sum with Multiple Results",
+      "difficulty": "Intermediate",
+      "file": "problems/08-two-sum-with-multiple-results.md"
+    },
+    {
+      "day": 9,
+      "title": "Bracket Expression Validator",
+      "difficulty": "Intermediate",
+      "file": "problems/09-bracket-expression-validator.md"
+    },
+    {
+      "day": 10,
+      "title": "Binary Search Toolkit",
+      "difficulty": "Intermediate",
+      "file": "problems/10-binary-search-toolkit.md"
+    },
+    {
+      "day": 11,
+      "title": "Merge Sorted Streams",
+      "difficulty": "Intermediate",
+      "file": "problems/11-merge-sorted-streams.md"
+    },
+    {
+      "day": 12,
+      "title": "Maximum Subarray with Range",
+      "difficulty": "Intermediate",
+      "file": "problems/12-maximum-subarray-with-range.md"
+    },
+    {
+      "day": 13,
+      "title": "First Unique Event in a Stream",
+      "difficulty": "Intermediate",
+      "file": "problems/13-first-unique-event-in-a-stream.md"
+    },
+    {
+      "day": 14,
+      "title": "Interval Scheduler and Conflict Detector",
+      "difficulty": "Intermediate",
+      "file": "problems/14-interval-scheduler-and-conflict-detector.md"
+    },
+    {
+      "day": 15,
+      "title": "Fibonacci Strategy Benchmark",
+      "difficulty": "Intermediate",
+      "file": "problems/15-fibonacci-strategy-benchmark.md"
+    },
+    {
+      "day": 16,
+      "title": "Power Set Generator with Limits",
+      "difficulty": "Intermediate\u2013Advanced",
+      "file": "problems/16-power-set-generator-with-limits.md"
+    },
+    {
+      "day": 17,
+      "title": "Longest Unique-Character Window",
+      "difficulty": "Intermediate\u2013Advanced",
+      "file": "problems/17-longest-unique-character-window.md"
+    },
+    {
+      "day": 18,
+      "title": "Cycle Detection and Linked Structure Inspection",
+      "difficulty": "Intermediate\u2013Advanced",
+      "file": "problems/18-cycle-detection-and-linked-structure-inspection.md"
+    },
+    {
+      "day": 19,
+      "title": "Binary Tree Level-Order Traversal",
+      "difficulty": "Intermediate\u2013Advanced",
+      "file": "problems/19-binary-tree-level-order-traversal.md"
+    },
+    {
+      "day": 20,
+      "title": "Island Counter with Connectivity Options",
+      "difficulty": "Intermediate\u2013Advanced",
+      "file": "problems/20-island-counter-with-connectivity-options.md"
+    },
+    {
+      "day": 21,
+      "title": "Coin Change with Reconstruction",
+      "difficulty": "Advanced",
+      "file": "problems/21-coin-change-with-reconstruction.md"
+    },
+    {
+      "day": 22,
+      "title": "Least Recently Used Cache",
+      "difficulty": "Advanced",
+      "file": "problems/22-least-recently-used-cache.md"
+    },
+    {
+      "day": 23,
+      "title": "Token-Bucket Rate Limiter",
+      "difficulty": "Advanced",
+      "file": "problems/23-token-bucket-rate-limiter.md"
+    },
+    {
+      "day": 24,
+      "title": "Concurrent Safe Counter and Aggregator",
+      "difficulty": "Advanced",
+      "file": "problems/24-concurrent-safe-counter-and-aggregator.md"
+    },
+    {
+      "day": 25,
+      "title": "Structured Log Parser and Summarizer",
+      "difficulty": "Advanced",
+      "file": "problems/25-structured-log-parser-and-summarizer.md"
+    },
+    {
+      "day": 26,
+      "title": "Priority-Based Task Scheduler",
+      "difficulty": "Advanced",
+      "file": "problems/26-priority-based-task-scheduler.md"
+    },
+    {
+      "day": 27,
+      "title": "In-Memory Key-Value Store with TTL",
+      "difficulty": "Advanced",
+      "file": "problems/27-in-memory-key-value-store-with-ttl.md"
+    },
+    {
+      "day": 28,
+      "title": "Resilient Retry Client",
+      "difficulty": "Advanced",
+      "file": "problems/28-resilient-retry-client.md"
+    },
+    {
+      "day": 29,
+      "title": "Composable HTTP Router",
+      "difficulty": "Advanced",
+      "file": "problems/29-composable-http-router.md"
+    },
+    {
+      "day": 30,
+      "title": "Concurrent Job Queue with Graceful Shutdown",
+      "difficulty": "Advanced",
+      "file": "problems/30-concurrent-job-queue-with-graceful-shutdown.md"
+    }
+  ]
+}
