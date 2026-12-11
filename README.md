@@ -109,33 +109,31 @@ Two hours per language is a target, not a reason to rush or conceal unfinished w
 
 For advanced problems, it is acceptable to complete the core implementation first and leave optional extensions for later.
 
-## 5. Suggested repository structure
+## 5. Repository structure
 
-You can keep all work in one public repository:
+Current layout of this repository:
 
 ```text
-30-days-of-rust-and-go/
+.
 ├── README.md
+├── manifest.json
 ├── problems/
 │   ├── 01-configurable-fizzbuzz-engine.md
 │   ├── 02-unicode-aware-text-reverser.md
-│   └── ...
-├── solutions/
-│   ├── rust/
-│   │   ├── 01/
-│   │   └── ...
-│   └── go/
-│       ├── 01/
-│       └── ...
-├── notes/
-│   ├── weekly-review-1.md
-│   ├── weekly-review-2.md
-│   ├── weekly-review-3.md
-│   └── final-review.md
+│   └── ... (through 30)
+├── rust/
+│   └── fizzbuzz/                  # problem 01 (Rust)
+│       ├── Cargo.toml
+│       ├── Cargo.lock
+│       └── src/
+│           ├── main.rs
+│           └── fizzbuzz.rs
+├── go/                            # Go solutions (WIP)
 └── .github/
     └── workflows/
-        └── tests.yml
 ```
+
+As more problems are solved, add corresponding solution folders under `rust/` and `go/`.
 
 
 Keep each language's build and test setup straightforward. For Rust, use Cargo. For Go, use Go modules and the standard `go test` workflow. Add dependencies only when they materially help solve the stated problem.
