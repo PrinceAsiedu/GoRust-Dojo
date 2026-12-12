@@ -2,37 +2,78 @@ package main
 
 import (
 	"fmt"
+	"bufio"
+	"os"
+	"strconv"
+	"strings"
 )
 
-func readUserInput(prompt string) string {
-	var input string
+func readLine(reader *bufio.Reader, prompt string) (string, error) {
 	fmt.Print(prompt)
-	fmt.Scanln(&input)
-
-	// check if input is of int type
-	return input
+	line, err := reader.ReadString('\n')
+	if err != nil && len(line) == 0 { // EOF with no data
+		return "", err
+	}
+	return strings.TrimRight(line, "\r\n"), nil
 }
 
-func readNumber(prompt string) int {
-	num := readUserInput(prompt)
-	var parsedNum int
-	fmt.Sscanf(num, "%d", &parsedNum)
-	return parsedNum
+func readInt(reader *bufio.Reader, prompt string) (int, error) {
+	text, err := readLine(reader, prompt)
+	if err != nil {
+		return 0, err
+	}
+	text = strings.TrimSpace(text)
+	n, err := strconv.Atoi(text)
+	if err != nil {
+		return 0, fmt.Errorf("invalid input: %w", err)
+	}
+	return n, nil
+}
+
+func run() error {
+	reader := bufio.NewReader(os.Stdin)
+
+	max, err := readInt(reader, "Enter the maximum number: ")
+	if err != nil {
+		return err
+	}
+	
+	ruleCount, err := readInt(reader, "How many rules would you like to add?")
+	if err != nil {
+		return err
+	}
+	if ruleCount < 0 {
+		return fmt.Errorf("invalid input: rule count must be non-negative")
+	}
+	
+	rules := make([]Rule, 0, ruleCount)
+	for i := range ruleCount  {
+		fmt.Printf("\nRule %d\n", i+1)
+
+		divisor, err := readInt(reader, fmt.Sprintf("Enter the divisor for rule %d: ", i+1))
+		if err != nil {
+			return err
+		}
+		output, err := readLine(reader, fmt.Sprintf("Enter the replacement text for rule %d: ", i+1))
+		if err != nil {
+			return err
+		}
+		rules = append(rules, Rule{Divisor: divisor, Output: output})
+	}
+	sequence, err := generateSequence(max, rules)
+	if err != nil {
+		return err
+	}
+	fmt.Println("\n=== FizzBuzz Result ===")
+	for _, item := range sequence {
+		fmt.Println(item)
+	}
+	return nil
 }
 
 func main() {
-	num := readNumber("Enter a number: ")
-	rule_count := readNumber("How many rules would you like to add?")
-	rules := make([]Rule, rule_count) // create a slice of rules of the specified size
-	for i := range rule_count {
-		rules[i] = Rule{
-			Divisor: readNumber(fmt.Sprintf("Enter the divisor for rule %d: ", i+1)),
-			Output:  readUserInput(fmt.Sprintf("Enter the word for rule %d: ", i+1)),
-		}
-	}
-	sequence := generateSequence(num, rules)
-
-	for _, item := range sequence {
-		fmt.Println(item)
+	if err := run(); err != nil {
+		fmt.Fprintln(os.Stderr, "Error:", err)
+		os.Exit(1)
 	}
 }
